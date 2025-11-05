@@ -25,11 +25,11 @@ Patterns that deal with object creation mechanisms, trying to create objects in 
 
 | Pattern | Description | Use Case |
 |---------|-------------|----------|
-| [**Abstract Factory**](./AbstractFactoryPattern/) | Creates families of related objects | Creating different types of computers (Laptop, SmartTV, Phone) |
-| [**Factory Method**](./ComputerFactory/) | Creates objects without specifying exact classes | Computer manufacturing system |
-| [**Singleton**](./Singleton/) | Ensures a class has only one instance | Logger service management |
-| [**Prototype**](./PrototypePattern/) | Creates objects by cloning existing instances | Robot component duplication |
-| [**Object Pool**](./ObjectPool/) | Manages a pool of reusable objects | Robot resource management |
+| [**Abstract Factory**](./abstract-factory-pattern/) | Creates families of related objects | Creating different types of computers (Laptop, SmartTV, Phone) |
+| [**Factory Method**](./computer-factory/) | Creates objects without specifying exact classes | Computer manufacturing system |
+| [**Singleton**](./singleton/) | Ensures a class has only one instance | Logger service management |
+| [**Prototype**](./prototype-pattern/) | Creates objects by cloning existing instances | Robot component duplication |
+| [**Object Pool**](./object-pool/) | Manages a pool of reusable objects | Robot resource management |
 
 ### 🏗️ Structural Patterns
 Patterns that deal with object composition, creating relationships between objects to form larger structures.
@@ -37,13 +37,13 @@ Patterns that deal with object composition, creating relationships between objec
 | Pattern | Description | Use Case |
 |---------|-------------|----------|
 | [**Adapter**](./adapter_pattern/) | Allows incompatible interfaces to work together | Legacy bank account system integration |
-| [**Bridge**](./Bridge_pattern/) | Separates abstraction from implementation | Bag colors and types separation |
-| [**Composite**](./Composite_pattern/) | Composes objects into tree structures | Worker hierarchy management |
-| [**Decorator**](./Decorator_pattern/) | Adds behavior to objects dynamically | Car feature enhancement |
-| [**Facade**](./Facade/) | Provides simplified interface to complex subsystem | Computer system management |
-| [**Filter/Criteria**](./Filter_pattern/) | Filters objects based on criteria | Product filtering system |
-| [**Flyweight**](./Flyweight_pattern/) | Minimizes memory usage by sharing data | Product inventory management |
-| [**Proxy**](./Proxy_pattern/) | Provides placeholder/surrogate for another object | File download service control |
+| [**Bridge**](./bridge_pattern/) | Separates abstraction from implementation | Bag colors and types separation |
+| [**Composite**](./composite_pattern/) | Composes objects into tree structures | Worker hierarchy management |
+| [**Decorator**](./decorator_pattern/) | Adds behavior to objects dynamically | Car feature enhancement |
+| [**Facade**](./facade/) | Provides simplified interface to complex subsystem | Computer system management |
+| [**Filter/Criteria**](./filter_pattern/) | Filters objects based on criteria | Product filtering system |
+| [**Flyweight**](./flyweight_pattern/) | Minimizes memory usage by sharing data | Product inventory management |
+| [**Proxy**](./proxy_pattern/) | Provides placeholder/surrogate for another object | File download service control |
 
 ### 🎭 Behavioral Patterns
 Patterns that focus on communication between objects and the assignment of responsibilities.
@@ -52,7 +52,7 @@ Patterns that focus on communication between objects and the assignment of respo
 |---------|-------------|----------|
 | [**Chain of Responsibility**](./COR_code/) | Passes requests along a chain of handlers | Authentication and authorization |
 | [**Command**](./command_pattern/) | Encapsulates requests as objects | Report generation system |
-| [**Interpreter**](./Interpreter_code/) | Defines grammar for language interpretation | Expression evaluation |
+| [**Interpreter**](./interpreter_code/) | Defines grammar for language interpretation | Expression evaluation |
 | [**Iterator**](./iterator_pattern/) | Provides sequential access to elements | Employee directory navigation |
 | [**Mediator**](./mediator_pattern/) | Defines object interaction through mediator | Chat system communication |
 | [**Memento**](./memento_pattern/) | Captures and restores object state | State backup and restoration |
@@ -87,26 +87,26 @@ cd design-patterns-java
 ```
 Design Patterns in Java/
 ├── README.md
-├── AbstractFactoryPattern/          # Abstract Factory Pattern
+├── abstract-factory-pattern/          # Abstract Factory Pattern
 ├── adapter_pattern/                 # Adapter Pattern
-├── Bridge_pattern/                  # Bridge Pattern
+├── bridge_pattern/                  # Bridge Pattern
 ├── command_pattern/                 # Command Pattern
 ├── Composite_pattern/               # Composite Pattern
-├── ComputerFactory/                 # Factory Method Pattern
+├── computer-factory/                 # Factory Method Pattern
 ├── COR_code/                        # Chain of Responsibility
-├── Decorator_pattern/               # Decorator Pattern
-├── Facade/                          # Facade Pattern
-├── Filter_pattern/                  # Filter/Criteria Pattern
-├── Flyweight_pattern/               # Flyweight Pattern
-├── Interpreter_code/                # Interpreter Pattern
+├── decorator_pattern/               # Decorator Pattern
+├── facade/                          # Facade Pattern
+├── filter_pattern/                  # Filter/Criteria Pattern
+├── flyweight_pattern/               # Flyweight Pattern
+├── interpreter_code/                # Interpreter Pattern
 ├── iterator_pattern/                # Iterator Pattern
 ├── mediator_pattern/                # Mediator Pattern
 ├── memento_pattern/                 # Memento Pattern
-├── ObjectPool/                      # Object Pool Pattern
+├── object-pool/                      # Object Pool Pattern
 ├── observer_pattern/                # Observer Pattern
-├── PrototypePattern/                # Prototype Pattern
-├── Proxy_pattern/                   # Proxy Pattern
-├── Singleton/                       # Singleton Pattern
+├── prototype-pattern/                # Prototype Pattern
+├── proxy_pattern/                   # Proxy Pattern
+├── singleton/                       # Singleton Pattern
 ├── state_pattern/                   # State Pattern
 ├── strategy_pattern/                # Strategy Pattern
 ├── template_method_pattern/         # Template Method Pattern
